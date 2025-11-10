@@ -15,7 +15,7 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(hello_test tests/hello_test.cpp src/hello.cpp)
-add_executable(main main.cpp src/hello.cpp)
+add_executable(dynamicarray_test tests/dynamicarray_test.cpp src/dynamicarray.cpp)
+add_executable(main main.cpp src/dynamicarray.cpp)
 
-target_link_libraries(hello_test PRIVATE Catch2::Catch2WithMain)
+target_link_libraries(dynamicarray_test PRIVATE Catch2::Catch2WithMain)
